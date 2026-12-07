@@ -1,0 +1,20 @@
+{
+  "name": "daqx",
+  "package": "daqx",
+  "version": "1.0.0",
+  "title": "مكتبة daqx — مكتبة daqx للغة APL للغة APL",
+  "description": "مكتبة daqx للغة APL. كلمات عربية للغة APL تلف حزمة daqx.",
+  "entry": "daqx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "daqx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "daqx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-daqx"
+}
