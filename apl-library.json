@@ -3,7 +3,7 @@
  "package": "daqx",
  "version": "1.0.0",
  "title": "مكتبة daqx للغة APL",
- "description": "مكتبة daqx للغة APL. كلمات عربية للغة APL تلف حزمة daqx.",
+ "description": "الحصول على البيانات من أجهزة القياس بأسماء عربية: بدء الإخراج التناظري وإيقافه.",
  "entry": "daqx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
